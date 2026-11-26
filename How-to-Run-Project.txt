@@ -1,0 +1,9 @@
+1. Open the extracted folder and double-click the .sln file.
+
+2. In the top toolbar, set Solution Configurations to "Debug" and
+   Solution Platforms to "x86" (32-bit, required for Irvine32).
+
+3. If Irvine32 is not at C:\Irvine, update Include Paths (MASM) and
+   Additional Library Directories (Linker) in Project Properties.
+
+4. Press Ctrl + F5 to build and run.
